@@ -1,0 +1,6 @@
+{
+  "name": "NeonFit Store",
+  "description": "Pakistan's online gym and home-workout equipment store with PKR pricing, nationwide delivery, Cash on Delivery, and secure checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
